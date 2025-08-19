@@ -51,7 +51,7 @@ struct ContentView: View {
 					}
 					.alert("Tem certeza que deseja deletar todos os amigos?", isPresented: $deletarAlertIsPresented) {
 						
-						Button("Sim", role: .destructive, action: deletarTodos)
+						Button("Sim, deletar \(pessoas.count) amigo(s)", role: .destructive, action: deletarTodos)
 						
 					} message: {
 						Text("Esta ação não pode ser revertida!")
